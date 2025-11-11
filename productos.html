@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>E-Commerce Product Listing</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+              "foreground-light": "#ffffff",
+              "foreground-dark": "#182234",
+              "text-light": "#0d121b",
+              "text-dark": "#ffffff",
+              "text-muted-light": "#4c669a",
+              "text-muted-dark": "#a0aec0",
+              "border-light": "#e7ebf3",
+              "border-dark": "#2d3748"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+    <script src="app.js" defer></script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-20 w-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm border-b border-border-light dark:border-border-dark">
+<div class="mx-auto flex max-w-7xl items-center justify-between whitespace-nowrap px-4 sm:px-6 lg:px-8 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined text-primary text-2xl"> view_cozy </span>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">E-Commerce</h2>
+</div>
+</div>
+<div class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium leading-normal text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary" href="#">New Arrivals</a>
+<a class="text-sm font-medium leading-normal text-primary dark:text-primary" href="#">Men</a>
+<a class="text-sm font-medium leading-normal text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary" href="#">Women</a>
+<a class="text-sm font-medium leading-normal text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary" href="#">Kids</a>
+<a class="text-sm font-medium leading-normal text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary" href="#">Sale</a>
+</div>
+<div class="flex items-center gap-4">
+<label class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-text-muted-light dark:text-text-muted-dark"> search </span>
+<input class="form-input w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border-none bg-background-light dark:bg-background-dark h-10 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark pl-10 pr-4 text-sm font-normal leading-normal" placeholder="Search" value=""/>
+</label>
+<div class="flex gap-2">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark hover:bg-border-light dark:hover:bg-border-dark">
+<span class="material-symbols-outlined"> person </span>
+</button>
+<button class="relative flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark hover:bg-border-light dark:hover:bg-border-dark">
+<span class="material-symbols-outlined"> shopping_cart </span>
+<span class="absolute top-1 right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">2</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="flex flex-col md:flex-row gap-8">
+<!-- Left Sidebar (Filtering Pane) -->
+<aside class="w-full md:w-1/4 lg:w-1/5 shrink-0">
+<div class="sticky top-24 space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark">Filter By</h3>
+<button class="text-sm font-medium text-primary hover:underline">Clear All</button>
+</div>
+<!-- Category Filter -->
+<div class="space-y-4 border-t border-border-light dark:border-border-dark pt-4">
+<h4 class="font-semibold text-text-light dark:text-text-dark">Category</h4>
+<div class="space-y-2">
+<label class="flex items-center gap-2">
+<input checked="" class="form-checkbox h-4 w-4 rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">Sneakers</span>
+</label>
+<label class="flex items-center gap-2">
+<input class="form-checkbox h-4 w-4 rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">Running Shoes</span>
+</label>
+<label class="flex items-center gap-2">
+<input class="form-checkbox h-4 w-4 rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">Boots</span>
+</label>
+<label class="flex items-center gap-2">
+<input class="form-checkbox h-4 w-4 rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">Formal Shoes</span>
+</label>
+</div>
+</div>
+<!-- Price Range Filter -->
+<div class="space-y-4 border-t border-border-light dark:border-border-dark pt-4">
+<h4 class="font-semibold text-text-light dark:text-text-dark">Price Range</h4>
+<div class="relative h-2 rounded-full bg-border-light dark:bg-border-dark">
+<div class="absolute h-2 rounded-full bg-primary" style="left: 10%; width: 60%;"></div>
+<div class="absolute -top-1 h-4 w-4 rounded-full bg-primary border-2 border-foreground-light dark:border-foreground-dark cursor-pointer" style="left: 10%;"></div>
+<div class="absolute -top-1 h-4 w-4 rounded-full bg-primary border-2 border-foreground-light dark:border-foreground-dark cursor-pointer" style="left: 70%;"></div>
+</div>
+<div class="flex justify-between text-sm text-text-muted-light dark:text-text-muted-dark">
+<span>$50</span>
+<span>$500</span>
+</div>
+</div>
+<!-- Brand Filter -->
+<div class="space-y-4 border-t border-border-light dark:border-border-dark pt-4">
+<h4 class="font-semibold text-text-light dark:text-text-dark">Brand</h4>
+<div class="space-y-2">
+<label class="flex items-center gap-2">
+<input checked="" class="form-checkbox h-4 w-4 rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">Nike</span>
+</label>
+<label class="flex items-center gap-2">
+<input class="form-checkbox h-4 w-4 rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">Adidas</span>
+</label>
+<label class="flex items-center gap-2">
+<input checked="" class="form-checkbox h-4 w-4 rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">Puma</span>
+</label>
+<label class="flex items-center gap-2">
+<input class="form-checkbox h-4 w-4 rounded border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">New Balance</span>
+</label>
+</div>
+</div>
+<button class="w-full flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-primary text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-4">Apply Filters</button>
+</div>
+</aside>
+<!-- Main Content Area (Product Grid) -->
+<div class="w-full md:w-3/4 lg:w-4/5">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 mb-4">
+<a class="text-text-muted-light dark:text-text-muted-dark text-sm font-medium leading-normal hover:text-primary" href="#">Home</a>
+<span class="text-text-muted-light dark:text-text-muted-dark text-sm font-medium leading-normal">/</span>
+<a class="text-text-muted-light dark:text-text-muted-dark text-sm font-medium leading-normal hover:text-primary" href="#">Men</a>
+<span class="text-text-muted-light dark:text-text-muted-dark text-sm font-medium leading-normal">/</span>
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Shoes</span>
+</div>
+<!-- PageHeading and Sorting -->
+<div class="flex flex-col sm:flex-row flex-wrap justify-between items-baseline gap-4 mb-6">
+<div class="flex flex-col gap-1">
+<p class="text-text-light dark:text-text-dark text-3xl font-black leading-tight tracking-[-0.033em]">Men's Sneakers</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-normal">Showing 24 of 128 results</p>
+</div>
+<!-- Chips (Sorting Dropdown) -->
+<div class="flex gap-3 overflow-x-auto">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-foreground-light dark:bg-foreground-dark border border-border-light dark:border-border-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Sort by: Price: Low to High</p>
+<span class="material-symbols-outlined text-text-light dark:text-text-dark text-base"> expand_more </span>
+</button>
+</div>
+</div>
+<!-- ImageGrid -->
+<div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<!-- Product Card 1 -->
+<div class="group relative flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" data-alt="A pair of classic white and blue runner sneakers" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5PCD752DLBL-x1RI8pm-yc0MQS93EOBup0pjSNRYzq_6V4w2lQMaULQM0DawQ8i4aTtKJZxjZb3LjKdU7pyntYnn0W0WjO9PgPDzseCorwd_CqhiJEbUDVYohmIbNfh_VgKz5wHRgGW3p1G7VjGzIxKVh6BQ8O_qRI3WJDIM7JKQQVx9_Ksk0p-fTt22O9X-xzaaz24iQIWGVFafyTAcsIx77NPtVSiCOHbMB48JQ31N_qHM6lrGp03lEGWTqsORNUkNC8WL3jqEd");'></div>
+<div class="absolute top-2 right-2 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">favorite</span></button>
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">add_shopping_cart</span></button>
+</div>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Classic Runner</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">$89.99</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group relative flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" data-alt="Stylish urban sneakers with a mixed-material design" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDzxwIWAdP-cUyV2-7-UKBr2uhm1EH9G71me3lrO-bYbD0KJJvnPVRLldMoZYb01xo7RXNkm7kTSo1gYqr6AeGZvF7bzLPeCYsPjOSf9_69NMsNKeYw8yf3iWy6nRVBkbNCmg6eORJGDeHXG_XBz6GB4pI_XoFuc4vi20sXQcfnCe7dSA4xumxpsGo322NjRg3X_QnUu8CFS7cEPFB_jYkLxSBgGSZupg2qowE_KpHV7Hpiu3Tgvscs0Md7RTWfmO0Td0DdXQ3BrRui");'></div>
+<div class="absolute top-2 right-2 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">favorite</span></button>
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">add_shopping_cart</span></button>
+</div>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Urban Walker</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">$120.00</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group relative flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" data-alt="Rugged trail exploring shoes in earthy tones" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB6VY_ApNT-8tAGznvHpWHDzAb0pcOcKMSe6L7LKylh1eaOtQycg-WJPulg4mfv3MQUoLJ9SSg1xGw-3vmsjxcRDGuKXIjjD9NqVbj9SiXA3r8EFnqpVdSSSWJi9KisVZwHnTp-n9lr_PlMSBZS-RBmPPjh2dUwaIOMl3VY2-WxK3b6o4TaItwkmWnn_WEVF0y5yl7vEyaDCHV8LRwYRFbUTzWs11a2-66skiIhNPcnKGsL23aF7vqGqkENBKW-Qig8eXxhY5BH0xxy");'></div>
+<div class="absolute top-2 right-2 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">favorite</span></button>
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">add_shopping_cart</span></button>
+</div>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Trail Explorer</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">$155.50</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group relative flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" data-alt="Classic black and white high-top canvas sneakers" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuByRXbDDghIdwK3C9D4VR8awMuN5AFnxfrz8uDZx97N4FTCdElyPzhrPITesPIDS6O-BCL_znXOXcRVnUxEd7T4IpjVSqD3wTVWPynNfX97bSQUdpA04K78VtkybmOvg9oeo-x2l1fEIGqBMCGTmvYrCp2Nv2LDxMPW_4H1Yb33epJdzLprWcPhw4WHURVPgzjsh0YsgmUo5qv9HZRhHq9WY7rYFT43MQQOqOuIwdxi1ZrIakuDfaKEpEpsxXZkQROkxFP6n_7m2B-E");'></div>
+<div class="absolute top-2 right-2 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">favorite</span></button>
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">add_shopping_cart</span></button>
+</div>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">High-Top Canvas</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">$75.00</p>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group relative flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" data-alt="Tan suede slip-on shoes" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCCVgMDf-owoqALCuP_elXEcGOstBYYBKurzwbpEUZM7U9IYXRlEdIdBM-hprPk80WG9WZDY4M_Yk_P28ie5D31JQ9Ye3QmqQ0LNCEeLElXfY37Uj6yZOIQeFomEB2M0oeERkm1-rvUUZDdygHQLUuhacrUt9_MNFWBhTPdV-qidqE4gS-wXRg8fB2Tb3Nl2Is89nr2ulX_pc_qOzOLu3KEOnVOWZslrQ9L9_AGm89AWbPlI6DibFktQlQD2myPMKYD9thENyEMMVGG");'></div>
+<div class="absolute top-2 right-2 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">favorite</span></button>
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">add_shopping_cart</span></button>
+</div>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Suede Slip-On</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">$95.00</p>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group relative flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" data-alt="Brown leather oxford dress shoes" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDfhebpp9lCS0YM8rNtvloZhsqYZMGqew4CHROyhJV4HmFqSuP5-ltFeplTkI6DLdej9itWIyKQA_hxksieNgxF2uHJTK6n4uzzRwIJcoXLV0UVUyvhriZY9aqFEIvz8DEAG8wnrqdDwd6J0Fg-XeiQJR7nZbltdhCZFD1YgDUCkfL2HcUqZhtZ2OhATI23XBGjZ2kdh9Jc2UHqOxC2YNuDrFQ7auFdqPEAWVvp3ueDXCpgSSl3X_XvMqakKP6nbxT1Meoa2QcR20n");'></div>
+<div class="absolute top-2 right-2 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">favorite</span></button>
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">add_shopping_cart</span></button>
+</div>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Leather Oxford</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">$180.00</p>
+</div>
+</div>
+<!-- Product Card 7 -->
+<div class="group relative flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" data-alt="Modern performance trainers in grey and neon green" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAVObKA1UlVQ4V4D6TKEbMUJt8UXAC6gZXssPRv9sDgIetbWqtpXcUxRce3hLJR-l7htj2cdIlDsAeWejDoRw6FOH0vXe_1zpjvkvb1pGXJ87pFU8QGhYPWgtVHV0Ofg2fRYKyre8jZkV8xsHAj2WCgGkZ-7UlMvPoZMFKMJ0CAPfgea831OxhjiQLSlrrBmUsygOOp62Lx1-RBrrFigNO2b9GrdZHtfLD7lpcWZSQYtRADFbqmvbBiJT0yuwOs5wa6SBgGkAm8JAD4");'></div>
+<div class="absolute top-2 right-2 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">favorite</span></button>
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">add_shopping_cart</span></button>
+</div>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Performance Trainer</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">$130.00</p>
+</div>
+</div>
+<!-- Product Card 8 -->
+<div class="group relative flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-background-light dark:bg-background-dark">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" data-alt="A pair of retro-style joggers in blue and yellow" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAdjyBoueymwEA_FNQsVT5MedisqPYpk2r4QFntrYvgfYTeIN-rTy7hHBeVwPeEdaoBkod7NjLXH99n19Lvphfothwlfxxs2KFJOD6nZV4ESozI10-OZrLcs_zTwKjYj58caXj_VPW5RuY2x3p0NQ80FxG7ROJ60izsWd_9Argez7L-l9CUjhn-TGvxY5tLgfOIthMMxddPc6w-n-wdnbcmm1XphZP0WWTWDJrP-uP0BD_14WC1li6gc6dtlQnCBO1dZ1I_SDb5lYWn");'></div>
+<div class="absolute top-2 right-2 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">favorite</span></button>
+<button class="h-8 w-8 rounded-full bg-foreground-light/80 dark:bg-foreground-dark/80 backdrop-blur-sm flex items-center justify-center text-text-light dark:text-text-dark hover:text-primary"><span class="material-symbols-outlined text-lg">add_shopping_cart</span></button>
+</div>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Retro Jogger</p>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal">$110.00</p>
+</div>
+</div>
+</div>
+<!-- Pagination Controls -->
+<nav aria-label="Pagination" class="flex items-center justify-center gap-4 mt-12">
+<a class="flex h-10 w-10 items-center justify-center rounded-lg border border-border-light dark:border-border-dark bg-foreground-light dark:bg-foreground-dark text-text-muted-light dark:text-text-muted-dark hover:border-primary hover:text-primary" href="#"><span class="material-symbols-outlined">chevron_left</span></a>
+<a class="flex h-10 w-10 items-center justify-center rounded-lg border border-primary bg-primary text-white" href="#">1</a>
+<a class="flex h-10 w-10 items-center justify-center rounded-lg border border-border-light dark:border-border-dark bg-foreground-light dark:bg-foreground-dark text-text-muted-light dark:text-text-muted-dark hover:border-primary hover:text-primary" href="#">2</a>
+<a class="flex h-10 w-10 items-center justify-center rounded-lg border border-border-light dark:border-border-dark bg-foreground-light dark:bg-foreground-dark text-text-muted-light dark:text-text-muted-dark hover:border-primary hover:text-primary" href="#">3</a>
+<span class="text-text-muted-light dark:text-text-muted-dark">...</span>
+<a class="flex h-10 w-10 items-center justify-center rounded-lg border border-border-light dark:border-border-dark bg-foreground-light dark:bg-foreground-dark text-text-muted-light dark:text-text-muted-dark hover:border-primary hover:text-primary" href="#">8</a>
+<a class="flex h-10 w-10 items-center justify-center rounded-lg border border-border-light dark:border-border-dark bg-foreground-light dark:bg-foreground-dark text-text-muted-light dark:text-text-muted-dark hover:border-primary hover:text-primary" href="#"><span class="material-symbols-outlined">chevron_right</span></a>
+</nav>
+</div>
+</div>
+</main>
+</div>
+</body></html>

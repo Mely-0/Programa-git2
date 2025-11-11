@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test - E-Commerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <script src="app.js" defer></script>
+</head>
+<body class="bg-gray-100 p-8">
+    <div class="max-w-4xl mx-auto">
+        <h1 class="text-3xl font-bold mb-8">🧪 Prueba de Funcionalidad del Carrito</h1>
+        
+        <!-- Cart Badge Test -->
+        <div class="bg-white p-6 rounded-lg shadow mb-6">
+            <h2 class="text-xl font-bold mb-4">Icono del Carrito</h2>
+            <button class="relative flex items-center justify-center h-12 w-12 bg-blue-600 text-white rounded-full hover:bg-blue-700">
+                <span class="material-symbols-outlined">shopping_cart</span>
+            </button>
+            <p class="text-sm text-gray-600 mt-2">El número de productos debería aparecer aquí arriba ↑</p>
+        </div>
+
+        <!-- Product Cards Test -->
+        <div class="bg-white p-6 rounded-lg shadow mb-6">
+            <h2 class="text-xl font-bold mb-4">Productos de Prueba</h2>
+            <div class="grid grid-cols-2 gap-4">
+                
+                <!-- Product 1 -->
+                <div class="flex h-full w-full flex-1 flex-col gap-4 rounded-xl border border-gray-200 p-4">
+                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" 
+                         style='background-image: url("https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400");'></div>
+                    <div class="flex flex-col gap-2">
+                        <p class="text-base font-medium">Auriculares Inalámbricos</p>
+                        <p class="text-sm text-gray-600">$99.99</p>
+                        <button class="flex items-center justify-center h-10 px-4 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700">
+                            <span class="material-symbols-outlined mr-2">add_shopping_cart</span>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="flex h-full w-full flex-1 flex-col gap-4 rounded-xl border border-gray-200 p-4">
+                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" 
+                         style='background-image: url("https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400");'></div>
+                    <div class="flex flex-col gap-2">
+                        <p class="text-base font-medium">Reloj Inteligente</p>
+                        <p class="text-sm text-gray-600">$149.99</p>
+                        <button class="flex items-center justify-center h-10 px-4 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="flex h-full w-full flex-1 flex-col gap-4 rounded-xl border border-gray-200 p-4">
+                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" 
+                         style='background-image: url("https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400");'></div>
+                    <div class="flex flex-col gap-2">
+                        <p class="text-base font-medium">Gafas de Sol</p>
+                        <p class="text-sm text-gray-600">$79.99</p>
+                        <button class="flex items-center justify-center h-10 px-4 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="flex h-full w-full flex-1 flex-col gap-4 rounded-xl border border-gray-200 p-4">
+                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" 
+                         style='background-image: url("https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400");'></div>
+                    <div class="flex flex-col gap-2">
+                        <p class="text-base font-medium">Mochila de Viaje</p>
+                        <p class="text-sm text-gray-600">$59.99</p>
+                        <button class="flex items-center justify-center h-10 px-4 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Cart Info -->
+        <div class="bg-white p-6 rounded-lg shadow">
+            <h2 class="text-xl font-bold mb-4">Información del Carrito</h2>
+            <div id="cart-info" class="space-y-2">
+                <p>Cargando...</p>
+            </div>
+            <div class="mt-4 flex gap-4">
+                <a href="carrito.html" class="bg-blue-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-700">
+                    Ver Carrito
+                </a>
+                <button onclick="window.shoppingCart.clear(); location.reload();" class="bg-red-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-red-700">
+                    Vaciar Carrito
+                </button>
+            </div>
+        </div>
+
+        <!-- Console Log -->
+        <div class="bg-gray-900 text-green-400 p-6 rounded-lg shadow mt-6 font-mono text-sm">
+            <h2 class="text-white text-xl font-bold mb-4">📋 Console Log</h2>
+            <div id="console-log" class="space-y-1 max-h-64 overflow-y-auto">
+                <p>Esperando eventos...</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Update cart info every second
+        setInterval(() => {
+            if (window.shoppingCart) {
+                const cart = window.shoppingCart;
+                const info = document.getElementById('cart-info');
+                info.innerHTML = `
+                    <p><strong>Productos en carrito:</strong> ${cart.items.length}</p>
+                    <p><strong>Total de items:</strong> ${cart.getItemCount()}</p>
+                    <p><strong>Subtotal:</strong> $${cart.getSubtotal().toFixed(2)}</p>
+                    <p><strong>Envío:</strong> $${cart.getShipping().toFixed(2)}</p>
+                    <p><strong>Impuestos:</strong> $${cart.getTaxes().toFixed(2)}</p>
+                    <p class="text-lg font-bold mt-2"><strong>Total Final:</strong> $${cart.getFinalTotal().toFixed(2)}</p>
+                `;
+            }
+        }, 500);
+
+        // Capture console.log
+        const consoleLog = document.getElementById('console-log');
+        const originalLog = console.log;
+        console.log = function(...args) {
+            originalLog.apply(console, args);
+            const message = args.map(arg => 
+                typeof arg === 'object' ? JSON.stringify(arg) : String(arg)
+            ).join(' ');
+            
+            const p = document.createElement('p');
+            p.textContent = `> ${message}`;
+            consoleLog.insertBefore(p, consoleLog.firstChild);
+            
+            // Keep only last 50 messages
+            while (consoleLog.children.length > 50) {
+                consoleLog.removeChild(consoleLog.lastChild);
+            }
+        };
+    </script>
+</body>
+</html>

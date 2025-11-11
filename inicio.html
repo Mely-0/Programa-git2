@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>E-Commerce Home Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1A237E",
+              "accent": "#FF7F50",
+              "background-light": "#F8F9FA",
+              "background-dark": "#101622",
+              "text-light": "#212121",
+              "text-dark": "#F8F9FA",
+              "subtext-light": "#616161",
+              "subtext-dark": "#9E9E9E",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+    <script src="app.js" defer></script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200/80 dark:border-gray-800/80 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-4 sm:px-8 md:px-10 lg:px-20 xl:px-40 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_330)">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clippath id="clip0_6_330">
+<rect fill="white" height="48" width="48"></rect>
+</clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">ShopSphere</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-text-light dark:text-text-dark hover:text-primary dark:hover:text-accent text-sm font-medium leading-normal" href="#">Shop</a>
+<a class="text-text-light dark:text-text-dark hover:text-primary dark:hover:text-accent text-sm font-medium leading-normal" href="#">About</a>
+<a class="text-text-light dark:text-text-dark hover:text-primary dark:hover:text-accent text-sm font-medium leading-normal" href="#">Contact</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4 sm:gap-8">
+<label class="flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-subtext-light dark:text-subtext-dark flex border-none bg-gray-200 dark:bg-gray-800 items-center justify-center pl-3 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 dark:focus:ring-accent/50 border-none bg-gray-200 dark:bg-gray-800 h-full placeholder:text-subtext-light dark:placeholder:text-subtext-dark px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search for products..." value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-gray-200 dark:bg-gray-800 text-text-light dark:text-text-dark hover:bg-gray-300 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-xl">person</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-gray-200 dark:bg-gray-800 text-text-light dark:text-text-dark hover:bg-gray-300 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined text-xl">shopping_bag</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="px-4 sm:px-8 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full">
+<div class="@container">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4 text-center" data-alt="Stylish person wearing modern clothes in a bright, airy setting" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB2FwszGMFgNbVCXQ4Dehn2U0NInIJxgN8Yx0zGO9Ctb1fgQlfy0cdK21_oYyGjnGDaIawtqdp7Athe-TslCJ0BVqKUFXd7hhf4e4Ps3Mx_jCOcllrok01qqpXpdK1ZD71Z0Sk9_Rcr9pQDQzqgtl2iFntqo3csBBgEuAibd_PdTe4qWlY_yqbcMBG-LoBUP9tyceiUaQT2S_eILKNlCVUCiilM2GEJf9-HOHrf2ix8e3rindezByysHJ7RnkKTbYhwCviDJFQlqK9L");'>
+<div class="flex flex-col gap-2">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">Summer Collection is Here</h1>
+<h2 class="text-gray-200 text-sm font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal">Discover the latest trends and refresh your look for the new season.</h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-accent text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Shop Now</span>
+</button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 border-y border-gray-200 dark:border-gray-800 my-10 py-6 px-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary dark:text-accent text-3xl">local_shipping</span>
+<div>
+<h3 class="font-bold">Free Shipping</h3>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">On orders over $50</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary dark:text-accent text-3xl">assignment_return</span>
+<div>
+<h3 class="font-bold">Easy Returns</h3>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">30-day money-back guarantee</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary dark:text-accent text-3xl">lock</span>
+<div>
+<h3 class="font-bold">Secure Payments</h3>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">Trusted by millions</p>
+</div>
+</div>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Featured Products</h2>
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch p-4 gap-4">
+<div class="flex h-full w-60 flex-1 flex-col gap-4 rounded-xl bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-800 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-t-xl flex flex-col" data-alt="A modern ceramic vase with a minimalist design" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCi-nmDNOsnZCfAihBK4ktQ0FtP3tOXL53egk42w1J3LwzmIXro7n984OfRjSD3ixHT2DST_phSsa9JxJznpP6a9OWpbOhHcBlxL-REm_KmVUySusjlAZmshp89u3ihhqMfwVTLwyLMjAiEz6qMNPb3A7S0nZueK_GpkeEYoK1t2V57_No66BeeqOmZy4H5luYBI5eP-_tka8X50Ibpkl0luCcfRHNSleCimLk7Vsme6n9uCz1_0NMPVdSpPYbaZUmO7eh8FeoAlRpG");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Ceramic Vase</p>
+<p class="text-subtext-light dark:text-subtext-dark text-sm font-normal leading-normal">$45.00</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-800 text-text-light dark:text-text-dark hover:bg-primary hover:text-white dark:hover:bg-accent dark:hover:text-white transition-colors text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Add to Cart</span>
+</button>
+</div>
+</div>
+<div class="flex h-full w-60 flex-1 flex-col gap-4 rounded-xl bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-800 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-t-xl flex flex-col" data-alt="A stylish brown leather crossbody bag" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDuMfVzQ056hzxUrkN-HGLwjtx48Q6j13dDVGi-N0_HvtV4E7AdgSUGrrM8SIBs0Ytzg9MOUUjU0M4u-K-1tsFlwZTZUKnbjN6wqpNCwWa0qufJtpJ6uLX10SNZlJyorTvho77ON7W3MgPdfm1wiYPdS3AL8ENgJUcJhaVG3P9zGN1Hh57qIYaQSKPcvXtaaKrXp10QN1GPKO2ereMLCPGWBd1Np3dIeN7l2g5j6zbdlG5UHtyFvLfdHC8pEFi_INygNA1ej2zgrJ7E");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Leather Crossbody</p>
+<p class="text-subtext-light dark:text-subtext-dark text-sm font-normal leading-normal">$89.99</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-800 text-text-light dark:text-text-dark hover:bg-primary hover:text-white dark:hover:bg-accent dark:hover:text-white transition-colors text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Add to Cart</span>
+</button>
+</div>
+</div>
+<div class="flex h-full w-60 flex-1 flex-col gap-4 rounded-xl bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-800 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-t-xl flex flex-col" data-alt="Sleek white wireless over-ear headphones" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVmf2fYWP78wzeClbe81bgqyC6GBbfNY00JdZPPHOUcvmcf_wOE7adDAUXnBvhXYcfF-MsEhTcACyFfI0Yy1WpuO2FAp3D9_dGIjoeA4ha_-HOO2xpNPNHfyjHjIuIZ0ZMWXj-amxo-K5RRXXUJk1KXnAQLPAwfCZGASSULGLwgE3v97X_e52xhkcSc9wn6XtpOIc6vi-G-bIFw0LfmpPGD0XgMLovSUT0lKA0Wgp_niz3nIm705E97LKSElWUpxbhA9gSGzwfHWDg");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Wireless Headphones</p>
+<p class="text-subtext-light dark:text-subtext-dark text-sm font-normal leading-normal">$120.00</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-800 text-text-light dark:text-text-dark hover:bg-primary hover:text-white dark:hover:bg-accent dark:hover:text-white transition-colors text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Add to Cart</span>
+</button>
+</div>
+</div>
+<div class="flex h-full w-60 flex-1 flex-col gap-4 rounded-xl bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-800 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-t-xl flex flex-col" data-alt="A lit scented candle in a glass jar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCEyL6gbWVPMi11wuHil7_14xsfHQrKa3DTIZ0JQslsP21K8R5XqqQqYwLAmF28rkpBLyrJ60H_dzPs1_XvkJ0Q6E9aebHsME55W1daOOV7df3iss5nVIxsH2oO-xSSIklAGv35PBoI9jiAbc1spM1ZeCio4vFqPMBdrLQpspIPSOlnXUSdlNVuZBh7D40hmJBF5DB3CQrPFOHZf_CpjG2IT1l2rjXFMRKmWicPUOqTLhugPJJQRg3RGHIubgdLO1BvxbbWBLSYdv-E");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Scented Candle</p>
+<p class="text-subtext-light dark:text-subtext-dark text-sm font-normal leading-normal">$25.00</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-800 text-text-light dark:text-text-dark hover:bg-primary hover:text-white dark:hover:bg-accent dark:hover:text-white transition-colors text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Add to Cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-10">Shop by Category</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 px-4">
+<a class="group relative aspect-square flex items-end justify-start p-6 rounded-xl overflow-hidden text-white font-bold text-xl hover:scale-105 transition-transform duration-300" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 group-hover:scale-110" data-alt="Woman wearing stylish modern apparel." style="background-image: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuC5HqFx8JXNFaqzRHbxyyT80zOC0Gu4Zse6OmkSSoGZQzoMC9lveA7lxHZ9Fc3tT8bFzGDeELsKR49bv13PArTHxRALSCY8pQEbYPzdLgzsWJXNqJ4RZ6ZR2JUm9s205lfrT2xLz3jPkYVoQC7MBJmdVUFAECLhYKP5Y636RAumt3BunATvB_400YChwj36HYkLt4mtTYp5GLOcqT7TDnXFaMEWRiWjJUEoBmMh67gY2xGzKG9jNEFMn5ls5PO-YITqSch1UcIRNlB_');"></div>
+<span class="relative z-10">Women's Apparel</span>
+</a>
+<a class="group relative aspect-square flex items-end justify-start p-6 rounded-xl overflow-hidden text-white font-bold text-xl hover:scale-105 transition-transform duration-300" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 group-hover:scale-110" data-alt="A fashionable man's shoe." style="background-image: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAo9TNrQbooiawS0mt1G9nduz8YoK_bhiwVdMsh1Pn9UlGQOHEv9YgZtnhy9L482BCx0M5aWrh1eK2criY5ByBcB0n588kEXokSsRvhGXPkk5RQY7I-_6Gn14QsCeWsmc19IOtwTNKNTjKg1sbnrizJ5z5Ez0MR3oZqo63L0qV1pBXn_PEsCd37Y0yGLXUgGqiXCTHg--wAnZlFjsEaYNDtgSZRSpybwE_eMpSsKIHJhKMe2Ce3Uwn-2LrpptGkaokQYiiQfr3Pwfut');"></div>
+<span class="relative z-10">Men's Footwear</span>
+</a>
+<a class="group relative aspect-square flex items-end justify-start p-6 rounded-xl overflow-hidden text-white font-bold text-xl hover:scale-105 transition-transform duration-300" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 group-hover:scale-110" data-alt="Various fashion accessories like hats and bags." style="background-image: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBPmx3siYeEb2s3jbF4u_In5_bz3EVkZ0u8UxLez9nt7Wrbi36RamqhZ4Tb-mBA080gorKWqM5pDdWMfJmm6fD2cAvklCRfZkAGBuUb35hM7YDpqISfp9y3_hHKq-e5q2FH64c2K4YhpXQseoak4_-G7JUWE7gMUzlU9h48R-PaBpDvU-stJnHJaVTLpuyLjLTsZNS3ps4HRtvMcHgSlpwnG3svo3X-ZOdFANGNrDusab9F03-ZdMD1_f21ug7N1Idh5vl9hgyEGq5g');"></div>
+<span class="relative z-10">Accessories</span>
+</a>
+<a class="group relative aspect-square flex items-end justify-start p-6 rounded-xl overflow-hidden text-white font-bold text-xl hover:scale-105 transition-transform duration-300" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 group-hover:scale-110" data-alt="A well-decorated modern living room." style="background-image: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBcC5Xw8UWDiniXTqxMNu8Wnd_UcNYcqOlVxQL6y1My6zZdGqtOh5hgWVfUMT6-06dPi0fzVnEScWpWAp1V5M4Rqd27oKVdQjwKvtDhtiCVllVPL2HyAI1cOowEScRklnVKcHjHkTAvaIShyTn2BILuF8AQID4X-bH9-JW1cuZOKK78tLzzBveG0JHRH7mjjIxuGI_KsPCIN6N9pVRIMA_xgcatB1l8Sb93AYrwBa_a0Vmrddg97mGZspXL8l04nvrzLHIiuZhFtoaj');"></div>
+<span class="relative z-10">Home Goods</span>
+</a>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-gray-100 dark:bg-gray-900 mt-10">
+<div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<div>
+<h3 class="text-sm font-semibold text-text-light dark:text-text-dark tracking-wider uppercase">Company</h3>
+<ul class="mt-4 space-y-4">
+<li><a class="text-base text-subtext-light dark:text-subtext-dark hover:text-primary dark:hover:text-accent" href="#">About Us</a></li>
+<li><a class="text-base text-subtext-light dark:text-subtext-dark hover:text-primary dark:hover:text-accent" href="#">Careers</a></li>
+<li><a class="text-base text-subtext-light dark:text-subtext-dark hover:text-primary dark:hover:text-accent" href="#">Press</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-text-light dark:text-text-dark tracking-wider uppercase">Customer Service</h3>
+<ul class="mt-4 space-y-4">
+<li><a class="text-base text-subtext-light dark:text-subtext-dark hover:text-primary dark:hover:text-accent" href="#">Contact Us</a></li>
+<li><a class="text-base text-subtext-light dark:text-subtext-dark hover:text-primary dark:hover:text-accent" href="#">FAQ</a></li>
+<li><a class="text-base text-subtext-light dark:text-subtext-dark hover:text-primary dark:hover:text-accent" href="#">Shipping &amp; Returns</a></li>
+</ul>
+</div>
+<div class="col-span-2 md:col-span-2">
+<h3 class="text-sm font-semibold text-text-light dark:text-text-dark tracking-wider uppercase">Subscribe to our newsletter</h3>
+<p class="mt-4 text-base text-subtext-light dark:text-subtext-dark">The latest deals and savings, sent to your inbox weekly.</p>
+<form class="mt-4 sm:flex sm:max-w-md">
+<label class="sr-only" for="email-address">Email address</label>
+<input autocomplete="email" class="form-input appearance-none min-w-0 w-full bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-700 rounded-md shadow-sm py-2 px-4 text-base text-text-light dark:text-text-dark placeholder-subtext-light dark:placeholder-subtext-dark focus:outline-none focus:ring-primary dark:focus:ring-accent focus:border-primary dark:focus:border-accent" id="email-address" name="email-address" placeholder="Enter your email" required="" type="email"/>
+<div class="mt-3 rounded-md sm:mt-0 sm:ml-3 sm:flex-shrink-0">
+<button class="w-full bg-primary text-white flex items-center justify-center rounded-md border border-transparent px-4 py-2 text-base font-medium hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:bg-accent dark:hover:bg-accent/90 dark:focus:ring-accent" type="submit">Subscribe</button>
+</div>
+</form>
+</div>
+</div>
+<div class="mt-8 border-t border-gray-200 dark:border-gray-700 pt-8 md:flex md:items-center md:justify-between">
+<p class="mt-8 text-base text-subtext-light dark:text-subtext-dark md:mt-0 md:order-1">© 2024 ShopSphere, Inc. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

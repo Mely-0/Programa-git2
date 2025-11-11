@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Product Details Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              "display": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+    <script src="app.js" defer></script>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden text-[#0d121b] dark:text-gray-200">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-700 px-4 sm:px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-[#0d121b] dark:text-white">
+<div class="size-6">
+<span class="material-symbols-outlined !text-3xl text-primary">storefront</span>
+</div>
+<h2 class="text-[#0d121b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">E-Commerce Site</h2>
+</div>
+<div class="hidden md:flex items-center gap-9">
+<a class="text-[#0d121b] dark:text-gray-300 text-sm font-medium leading-normal" href="#">New Arrivals</a>
+<a class="text-[#0d121b] dark:text-gray-300 text-sm font-medium leading-normal" href="#">Categories</a>
+<a class="text-[#0d121b] dark:text-gray-300 text-sm font-medium leading-normal" href="#">Sale</a>
+<a class="text-[#0d121b] dark:text-gray-300 text-sm font-medium leading-normal" href="#">Brands</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4">
+<label class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#4c669a] dark:text-gray-400 flex border-none bg-gray-200 dark:bg-background-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#0d121b] dark:text-white focus:outline-0 focus:ring-0 border-none bg-gray-200 dark:bg-background-dark focus:border-none h-full placeholder:text-[#4c669a] dark:placeholder:text-gray-400 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search" value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-gray-200 dark:bg-gray-800 text-[#0d121b] dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-[#0d121b] dark:text-white">favorite</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-gray-200 dark:bg-gray-800 text-[#0d121b] dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-[#0d121b] dark:text-white">shopping_cart</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBobFwD470-dBYyg5Wszkwf-xby9uo6sXezPlUB54ZJXpdPSg1ymv8X0YCOO1QEuwkxBVgeMNZ9dM_dPyFccTCNMUp2pb4dBwpF-vxIP86rWcXmK6LQTJEQUKQJJ263h32Z7fho1J8tRhBfTSK3ya6DDw7_zu8wY6LBZiarHA2w2Lj6_nbIYkrldekPX1K-pbJ3zfwOhjnDXGwIhwaihTOZo6MCcAb3xnP1_PvOhqd50TPiUqqw5xgsWsqf71RvTJfP-sbhTQD8jpwF');"></div>
+</div>
+</header>
+<main class="px-4 sm:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-6xl flex-1">
+<div class="flex flex-wrap gap-2 p-4">
+<a class="text-[#4c669a] dark:text-gray-400 text-sm font-medium leading-normal" href="#">Home</a>
+<span class="text-[#4c669a] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<a class="text-[#4c669a] dark:text-gray-400 text-sm font-medium leading-normal" href="#">Vases</a>
+<span class="text-[#4c669a] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<span class="text-[#0d121b] dark:text-white text-sm font-medium leading-normal">Modern Ceramic Vase</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 p-4">
+<!-- Left Column: Image Gallery -->
+<div class="flex flex-col gap-4">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden rounded-xl aspect-square bg-gray-100 dark:bg-gray-800" data-alt="Main view of a modern ceramic vase" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsM8x6zPXAdwyQEXEv8UyhcSMJCaOW5-7AGfa5SwVpjEb-fdnzViYZFnsHdnoNVkSR6qZAnOPuchU3jOjcEeNYIrxbDtX7FseogweeBxEPhbEkxhVKiNjxt1yYBYxCAeacyaq3dJntRHjEQfVaVS4NAdfyt1E75UZ6i6doaGdtiTcmlx3IudeLCdhFf8fRNERvX4l1zowOIElq5BI77whpcQd0i_Yrk0qDNuqMzM1lhPeWnfLSnnFSrVGB0J8sLo4lqE4DHlUeNcgo");'></div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(80px,1fr))] gap-3">
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg border-2 border-primary" data-alt="Side view of the ceramic vase" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASd6IDNzFzN_ZnwPLp_OhQjlmMWswTr1N-rOkRQJBXO37zx0RdwmeRd_TF3x-3IDiW8S_olHYYxXUzmPWfoGrt94-PQWGb_TsRLHTki7n0NeJFJ8v3uL_Grqzt9RycGjh_X-fWpxnhnL98x3CCAsSB740W3Hz10LYLDrWmJnMXbYN4DOlubneUQmkvzGRbyRCK4ikjn6prkLJlgUwmOEWxIwgNydWluHIqgS_jkNM2wzQwjO6xThAjrY4jmvAASGBw58uH0IOasZtG");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg opacity-70 hover:opacity-100 transition-opacity" data-alt="Top view of the ceramic vase" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjXZ2FrzVbXAPnbSACv0ePZPAxccwlewk7OnG06PnsQkfWJNPYRBqMEW3KkP5S7zpjDOPjtOL1Wy71Levj8zCC1GxNsM2mft-tsKNnWChJyYG8Uio7XyJRLFr9OBJhLyFZGdyD-ndMAmxCbSi9giVQR-pucJMViVmdt-OrpfPm-J3F3L0x9u-k1ZtrJJSa5qv5ri_5Iby0gUwMtuhKGnuFVat1SMWBztXGEkV0IHRtKufCR63sSKxVpKp-V0NBEkKiFbpB4Bsh2Slh");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg opacity-70 hover:opacity-100 transition-opacity" data-alt="Lifestyle shot of the ceramic vase on a table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBgfEiKtMlTzprawQPEy4svpPsIrIwCznWaZadaqVcKNasgZgnSOs7hvNeDE1UG8RPTkvv2xUj9O4qN2dRKEPV7z6AymeiouZu2cM0zON4u95IzBdeiJ1xt3G9JOSuP7R_NkrIGNQKkSQ3eNkXWmwuiPOClVaq_AZEIabhM5iocL2r4p2lYqAetzIRxcyuhSIFfUxBWEU9Yr5tb1uLY-3fmel5P2iK4b9feTA86oYQLzOCjcUzxLkykjyY2gWup-k--liOy1H1akgUs");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg opacity-70 hover:opacity-100 transition-opacity" data-alt="Close-up detail of the vase texture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2YXyuya_lTB9uKKODeFLoS3QJl_i3nj7hRht9HdXo0lLtsry_kdCbvTSvzaZcXJIMzXN41qasg7kONUp6BK7at6M4BkU2CXErOhoWttD9zwmsb2C7Vg9Wu6OKhpDHLT5ZwGC3r9fspseVmEf8cqraUuzlaqdnnCnVA6L0Yo0BVxKaVIA_4IktusAQzDyVXeh7p0mBcKO_5t9Sw7TXnnqiQdaJN3NnfUXgHIwf465dk6cUAnc0GJooiix-C1nOIfqzlEx-ftPXUyDg");'></div>
+</div>
+</div>
+</div>
+<!-- Right Column: Product Info -->
+<div class="flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<p class="text-primary text-sm font-bold uppercase tracking-wider">Ceramics Co.</p>
+<h1 class="text-[#0d121b] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Modern Ceramic Vase</h1>
+<div class="flex items-center gap-2 mt-2">
+<div class="flex text-yellow-500">
+<span class="material-symbols-outlined !text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-xl">star</span>
+</div>
+<a class="text-[#4c669a] dark:text-gray-400 text-sm font-medium" href="#reviews">(121 Reviews)</a>
+</div>
+<p class="text-4xl font-bold mt-4 text-[#0d121b] dark:text-white">$75.00</p>
+<p class="text-[#4c669a] dark:text-gray-300 text-base font-normal leading-normal mt-2">A beautifully crafted vase to elevate any space with its minimalist design and smooth matte finish.</p>
+</div>
+<div class="flex flex-col gap-4">
+<div>
+<label class="text-sm font-medium text-[#0d121b] dark:text-gray-300">Color</label>
+<div class="flex items-center gap-2 mt-2">
+<button class="size-8 rounded-full bg-white border-2 border-primary" data-alt="White color swatch"></button>
+<button class="size-8 rounded-full bg-gray-800" data-alt="Charcoal color swatch"></button>
+<button class="size-8 rounded-full bg-stone-300" data-alt="Stone color swatch"></button>
+</div>
+</div>
+<div>
+<label class="text-sm font-medium text-[#0d121b] dark:text-gray-300">Size</label>
+<div class="grid grid-cols-3 gap-2 mt-2">
+<button class="flex items-center justify-center p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent text-sm font-semibold">Small</button>
+<button class="flex items-center justify-center p-3 rounded-lg border border-primary bg-primary/20 text-primary dark:border-primary dark:bg-primary/30 dark:text-white text-sm font-semibold">Medium</button>
+<button class="flex items-center justify-center p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent text-sm font-semibold">Large</button>
+</div>
+</div>
+<div>
+<label class="text-sm font-medium text-[#0d121b] dark:text-gray-300">Quantity</label>
+<div class="flex items-center gap-2 mt-2 border border-gray-300 dark:border-gray-600 rounded-lg p-2 max-w-[120px]">
+<button class="px-2 text-[#4c669a] dark:text-gray-400 font-bold text-lg">-</button>
+<input class="w-full text-center bg-transparent border-0 focus:ring-0 text-[#0d121b] dark:text-white font-semibold" type="text" value="1"/>
+<button class="px-2 text-primary font-bold text-lg">+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-3">
+<button class="flex-1 flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-primary text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] px-6">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-gray-200 dark:bg-gray-800 text-[#0d121b] dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 px-4">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Details Section -->
+<div class="mt-12 p-4">
+<div class="border-b border-gray-300 dark:border-gray-700">
+<nav aria-label="Tabs" class="flex gap-8">
+<a class="px-1 pb-4 text-base font-semibold text-primary border-b-2 border-primary" href="#">Description</a>
+<a class="px-1 pb-4 text-base font-medium text-[#4c669a] dark:text-gray-400 hover:text-primary dark:hover:text-primary border-b-2 border-transparent" href="#">Specifications</a>
+<a class="px-1 pb-4 text-base font-medium text-[#4c669a] dark:text-gray-400 hover:text-primary dark:hover:text-primary border-b-2 border-transparent" href="#" id="reviews">Reviews</a>
+</nav>
+</div>
+<div class="py-8">
+<h3 class="text-2xl font-bold text-[#0d121b] dark:text-white">Product Description</h3>
+<p class="mt-4 text-[#4c669a] dark:text-gray-300 leading-relaxed">
+                                Experience the perfect blend of modern aesthetics and timeless craftsmanship with our Modern Ceramic Vase. Designed to be a standout piece in any room, this vase features a sleek, minimalist silhouette that complements a wide range of interior styles, from contemporary to Scandinavian. The smooth, matte finish provides a tactile experience, inviting you to touch and appreciate its quality. Whether displaying a vibrant bouquet of fresh flowers or standing alone as a sculptural object, this vase adds a touch of understated elegance to your home.
+                            </p>
+<ul class="list-disc list-inside mt-4 space-y-2 text-[#4c669a] dark:text-gray-300">
+<li>Handcrafted from high-quality, durable ceramic.</li>
+<li>Features a non-porous glaze to hold water safely.</li>
+<li>Available in three neutral colors to match any decor.</li>
+<li>Easy to clean and maintain its pristine look.</li>
+</ul>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>
