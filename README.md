@@ -272,3 +272,5 @@ Este proyecto es de uso educativo.
 **Desarrollado con ❤️ para el curso GA6-220501096-AA3-EV02**
 
 **Última actualización**: Noviembre 2025
+#   P r o g r a m a - g i t 2  
+ 
