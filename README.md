@@ -273,4 +273,5 @@ Este proyecto es de uso educativo.
 
 **Última actualización**: Noviembre 2025
 #   P r o g r a m a - g i t 2  
+ #   P r o g r a m a - g i t 2  
  
